@@ -21,11 +21,15 @@ Una vez realizado ésto, ya tenemos la primera parte de la configuración de nue
 
 Para configurar el SonOff Dual R2, lo primero es [tasmotizarlo](https://tasmota.github.io/docs/devices/Sonoff-Dual-R2/), lo que si requiere de unos conocimientos un poco más avanzados aunque mínimos.
 
+Una vez le hayamos instaldo el Tasmota, tendremos que configurarle nuestra Wifi usando los pasos descritos en su web de [configuración inicial](https://tasmota.github.io/docs/Getting-Started/#initial-configuration).
+
 Una vez realizado este proceso, lo siguiente es asignarle también una IP fija en nuestro router de manera similar a como lo hicimos con nuestro Venus o ColorControl GX, para ello hemos de averiguar la MAC de nuestro SonOff o al menos parte de ella. Cuando lo tasmotizamos al arrancar se pondrá por defecto en modo AP y mostrará parte de la MAC al final del nombre del SSID de la Wifi, por lo que con eso nos debería de bastar para localizarlo en nuestro router y asignarle otra IP, digamos que será la **.13**.
 
 Una vez hecho, nos conectamos con un navegador al SonOff, entramos en **Configuración, Recuperar Configuración** y elegimos el fichero _Config_CargaCoche_11.0.0.dmp_ (es posible que este fichero cambie de nombre a medida que vayamos actualizando la versión del Tasmota en el SonOff, actualmente en la versión 11.0.0) y le damos a **Start Restore**.
 
 ![Restore](https://cine.no-ip.info/imagenes/ConfigSonOff.png)
+
+Posterior a ésto, tendremos que volver a [configurarle](https://tasmota.github.io/docs/Getting-Started/#initial-configuration) nuestra wifi como hicimos después de instlarle el Tasmota.
 
 Después de esto el equipo se reiniciará en unos segundos y ahora solo tendremos que volver al menú de **Configuración, MQTT**, y en el campo **host** poner la IP que le asignamos a nuestro Venus/ColorControl, en nuestro caso la .12.
 
